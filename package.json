@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "hardhat": "^2.18.0"
+    "hardhat": "^3.1.10"
   },
   "dependencies": {
     "@nomiclabs/hardhat-ethers": "^2.2.3",
